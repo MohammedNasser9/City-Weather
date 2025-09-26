@@ -3,7 +3,7 @@
 A modern weather application built with **React** and **Material UI**, supporting both **English** and **Arabic** languages.  
 It fetches real-time weather data from the **OpenWeather API** and displays temperature, conditions, and city details in a clean and responsive UI.
 
-🔗 **Live Demo:** [View on Vercel](https://your-vercel-link-here.vercel.app)
+🔗 **Live Demo:** [View on Vercel](https://city-weather-five.vercel.app/)
 
 ---
 
@@ -27,7 +27,7 @@ It fetches real-time weather data from the **OpenWeather API** and displays temp
 ## Installation & Setup
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/weather-app.git
+git clone https://github.com/MohammedNasser9/City-Weather.git
 
 # Navigate to the project
 cd weather-app
